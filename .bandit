@@ -1,0 +1,9 @@
+exclude_dirs:
+  - .venv
+  - tests
+  - migrations
+  - .git
+  - __pycache__
+
+skips:
+  - B101

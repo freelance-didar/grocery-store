@@ -36,7 +36,6 @@ __pycache__/
 .python-version
 .pytest_cache/
 .mypy_cache/
-.ipynb_checkpoints/
 venv/
 env/
 .venv/
@@ -52,7 +51,6 @@ htmlcov/
 .coverage.*
 *.cover
 .hypothesis/
-.pytest_cache/
 test-results/
 junit.xml
 
@@ -86,7 +84,6 @@ yarn-debug.log*
 yarn-error.log*
 dist/
 build/
-static/
 staticfiles/
 media/
 assets/
@@ -112,11 +109,10 @@ site/
 docker-compose.override.yml
 docker-data/
 
-# Jupyter Notebook (already partially covered, but consolidated)
+# Jupyter Notebook
 .ipynb_checkpoints/
 
 # GitHub and CI/CD
-.github/
 .gitattributes
 .gitmodules
 
