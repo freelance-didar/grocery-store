@@ -95,3 +95,9 @@ fail_under = 85
 
 [tool.django-stubs]
 django_settings_module = "config.settings.local"
+
+[tool.bandit]
+exclude_dirs = [
+    ".venv",
+    "tests",
+]

@@ -35,7 +35,7 @@ COPY --from=builder /app/.venv /app/.venv
 
 ENV PATH="/app/.venv/bin:$PATH"
 
-COPY . .
+COPY . /app
 
 RUN chown -R django:django /app
 

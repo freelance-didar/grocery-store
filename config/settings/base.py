@@ -26,12 +26,22 @@ ALLOWED_HOSTS = [host.strip() for host in settings.allowed_hosts.split(",")]
 # Application definition
 
 INSTALLED_APPS = [
+    # Django Apps
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    # Custom Apps
+    "src.apps.users",
+    "src.apps.catalog",
+    "src.apps.cart",
+    "src.apps.orders",
+    "src.apps.inventory",
+    "src.apps.delivery",
+    "src.apps.payments",
+    "src.apps.search",
 ]
 
 MIDDLEWARE = [
@@ -67,24 +77,17 @@ WSGI_APPLICATION = "config.wsgi.application"
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
-if settings.debug:
-    DATABASES = {
-        "default": {
-            "ENGINE": "django.db.backends.sqlite3",
-            "NAME": BASE_DIR / "db.sqlite3",
-        }
+
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": settings.postgres_db,
+        "USER": settings.postgres_user,
+        "PASSWORD": settings.postgres_password,
+        "HOST": settings.postgres_host,
+        "PORT": settings.postgres_port,
     }
-else:
-    DATABASES = {
-        "default": {
-            "ENGINE": "django.db.backends.postgresql",
-            "NAME": settings.postgres_db,
-            "USER": settings.postgres_user,
-            "PASSWORD": settings.postgres_password,
-            "HOST": settings.postgres_host,
-            "PORT": settings.postgres_port,
-        }
-    }
+}
 
 
 # Password validation
