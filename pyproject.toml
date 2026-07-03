@@ -20,17 +20,17 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "ruff>=0.12.0",
-    "mypy>=1.17.0",
-    "pytest>=8.4.1",
-    "pytest-django>=4.11.1",
-    "pytest-cov>=6.2.1",
-    "factory-boy>=3.3.3",
-    "bandit>=1.8.6",
-    "pre-commit>=4.2.0",
-    "django-upgrade>=1.28.0",
-    "semgrep>=1.130.0",
-    "django-stubs[compatible-mypy]>=5.2.0",
+    "ruff==0.15.20",
+    "mypy==1.18.2",
+    "pytest==9.1.1",
+    "pytest-django==4.12.0",
+    "pytest-cov==7.0.0",
+    "factory-boy==3.3.3",
+    "bandit==1.8.6",
+    "pre-commit==4.3.0",
+    "django-upgrade==1.29.1",
+    "semgrep==1.130.0",
+    "django-stubs[compatible-mypy]==5.2.9",
 ]
 
 [tool.ruff]
