@@ -29,7 +29,7 @@ dev = [
     "bandit==1.8.6",
     "pre-commit==4.3.0",
     "django-upgrade==1.29.1",
-    "semgrep==1.130.0",
+    "semgrep==1.168.0",
     "django-stubs[compatible-mypy]==5.2.9",
 ]
 
