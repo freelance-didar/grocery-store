@@ -1,7 +1,7 @@
 # ==========================
 # Base image
 # ==========================
-FROM python:3.12.11-slim-bookworm AS base
+FROM python:3.14.7-slim-bookworm AS base
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
